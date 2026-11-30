@@ -26,7 +26,7 @@ The project answers three questions in order.
 | [Project report (PDF)](VBL_FSA_Project_Report.pdf) | Three-page summary of the question, each activity, the findings and what I would do differently |
 | [Governance and reporting quality audit (PDF)](VBL_Governance_and_Reporting_Quality_Audit.pdf) | Qualitative audit of reporting, governance, the auditor, forensic red flags and risk disclosure |
 | [Workbook (Excel)](VBL_FSA_Workbook.xlsx) | CY2021 to CY2025 statements, ratios, DuPont, RNOA reformulation, cash flow quality, organic versus acquired growth, non-recurring items and a five-year forecast to CY2030, plus a valuation extension |
-| [verify_figures.py](verify_figures.py) | Script that recomputes the quantitative claims and flags any mismatch |
+| [verify_figures.py](verify_figures.py) | Script written for the original course submission that recomputes its figures and flags any mismatch |
 
 ## Approach
 
